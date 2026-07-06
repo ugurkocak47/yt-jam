@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.syncstream.app.RoomSessionTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-07-05T19:24:37" hostname="ROOT-LEGION" time="0.029">
+  <properties/>
+  <testcase name="remoteCommandDoesNotEchoBack" classname="com.syncstream.app.RoomSessionTest" time="0.01"/>
+  <testcase name="enqueue_reportsServerDecision_andQueueEventsReachUi" classname="com.syncstream.app.RoomSessionTest" time="0.006"/>
+  <testcase name="adStallSendsPauseSyncAdSignal" classname="com.syncstream.app.RoomSessionTest" time="0.006"/>
+  <testcase name="startConnectsAndJoins" classname="com.syncstream.app.RoomSessionTest" time="0.001"/>
+  <testcase name="adWaitSignalsReachUi" classname="com.syncstream.app.RoomSessionTest" time="0.003"/>
+  <testcase name="localPlayIsBroadcast" classname="com.syncstream.app.RoomSessionTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

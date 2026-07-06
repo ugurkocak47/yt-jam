@@ -1,0 +1,19 @@
+services:
+  syncstream-api:
+    build:
+      context: ./backend
+      dockerfile: SyncStream.Api/Dockerfile
+    container_name: syncstream-api
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: ${ASPNETCORE_ENVIRONMENT:-Development}
+      # Supabase bağlantısı (.env dosyasından; repo'ya gizli anahtar koymayın).
+      # Boş bırakılırsa backend in-memory mağazaya düşer (geliştirme modu).
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY:-}
+      SUPABASE_JWT_SECRET: ${SUPABASE_JWT_SECRET:-}
+    restart: unless-stopped
+
+# Not: Veritabanı ve Auth, yönetilen Supabase üzerinde çalışır; lokal geliştirmede
+# tam Supabase stack'i gerekiyorsa `supabase start` (Supabase CLI) kullanılır.

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.syncstream.app.StoreApiTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-07-05T19:24:37" hostname="ROOT-LEGION" time="0.004">
+  <properties/>
+  <testcase name="parseProfileExtractsInventory" classname="com.syncstream.app.StoreApiTest" time="0.001"/>
+  <testcase name="malformedBodiesReturnEmptyOrNull" classname="com.syncstream.app.StoreApiTest" time="0.001"/>
+  <testcase name="hexColorParsing" classname="com.syncstream.app.StoreApiTest" time="0.0"/>
+  <testcase name="parseKindAcceptsStringToo" classname="com.syncstream.app.StoreApiTest" time="0.002"/>
+  <testcase name="parseCatalogFromBackendShape" classname="com.syncstream.app.StoreApiTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

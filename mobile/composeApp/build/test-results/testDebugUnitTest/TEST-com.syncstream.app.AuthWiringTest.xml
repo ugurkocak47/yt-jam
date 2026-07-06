@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.syncstream.app.AuthWiringTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-07-05T19:24:37" hostname="ROOT-LEGION" time="0.027">
+  <properties/>
+  <testcase name="hubUrl_appendsTokenAsQueryParameter" classname="com.syncstream.app.AuthWiringTest" time="0.01"/>
+  <testcase name="storeApi_readsTokenPerRequest_soLoginActivatesWithoutRebuild" classname="com.syncstream.app.AuthWiringTest" time="0.009"/>
+  <testcase name="storeApi_staysAnonymousWithoutToken" classname="com.syncstream.app.AuthWiringTest" time="0.003"/>
+  <testcase name="hubUrl_usesAmpersandWhenQueryExists" classname="com.syncstream.app.AuthWiringTest" time="0.001"/>
+  <testcase name="hubUrl_urlEncodesToken" classname="com.syncstream.app.AuthWiringTest" time="0.0"/>
+  <testcase name="storeApi_sendsBearerHeaderWhenTokenPresent" classname="com.syncstream.app.AuthWiringTest" time="0.004"/>
+  <testcase name="hubUrl_unchangedWithoutToken" classname="com.syncstream.app.AuthWiringTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

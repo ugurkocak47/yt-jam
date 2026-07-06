@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.syncstream.app.RoomCodeTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-07-05T19:24:37" hostname="ROOT-LEGION" time="0.007">
+  <properties/>
+  <testcase name="normalizeTrimsAndUppercases" classname="com.syncstream.app.RoomCodeTest" time="0.0"/>
+  <testcase name="generateIsDeterministicWithSeed" classname="com.syncstream.app.RoomCodeTest" time="0.004"/>
+  <testcase name="generatedCodesAreValid" classname="com.syncstream.app.RoomCodeTest" time="0.002"/>
+  <testcase name="wrongLengthOrCharsetIsInvalid" classname="com.syncstream.app.RoomCodeTest" time="0.0"/>
+  <testcase name="ambiguousCharactersAreRejected" classname="com.syncstream.app.RoomCodeTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

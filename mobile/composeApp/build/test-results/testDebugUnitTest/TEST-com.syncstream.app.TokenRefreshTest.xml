@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.syncstream.app.TokenRefreshTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-07-05T19:24:37" hostname="ROOT-LEGION" time="0.032">
+  <properties/>
+  <testcase name="withoutHandler_401IsReturnedAsIs" classname="com.syncstream.app.TokenRefreshTest" time="0.007"/>
+  <testcase name="on401_refreshesAndRetriesOnceWithFreshToken" classname="com.syncstream.app.TokenRefreshTest" time="0.004"/>
+  <testcase name="refresher_signsOutWhenRefreshTokenRejected" classname="com.syncstream.app.TokenRefreshTest" time="0.007"/>
+  <testcase name="on401_whenRefreshFails_doesNotRetry" classname="com.syncstream.app.TokenRefreshTest" time="0.002"/>
+  <testcase name="refresher_appliesNewSessionOnSuccess" classname="com.syncstream.app.TokenRefreshTest" time="0.002"/>
+  <testcase name="persistent401_retriesExactlyOnce_noLoop" classname="com.syncstream.app.TokenRefreshTest" time="0.005"/>
+  <testcase name="refresher_noopWithoutApiOrToken" classname="com.syncstream.app.TokenRefreshTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

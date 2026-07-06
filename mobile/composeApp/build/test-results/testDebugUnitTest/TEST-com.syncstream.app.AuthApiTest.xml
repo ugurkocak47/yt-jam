@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.syncstream.app.AuthApiTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-07-05T19:24:37" hostname="ROOT-LEGION" time="0.273">
+  <properties/>
+  <testcase name="refresh_postsRefreshTokenGrant" classname="com.syncstream.app.AuthApiTest" time="0.253"/>
+  <testcase name="signIn_mapsMsgStyleErrorBody" classname="com.syncstream.app.AuthApiTest" time="0.005"/>
+  <testcase name="signIn_parsesSessionAndSendsCredentials" classname="com.syncstream.app.AuthApiTest" time="0.004"/>
+  <testcase name="malformedSuccessBody_isFailureNotCrash" classname="com.syncstream.app.AuthApiTest" time="0.001"/>
+  <testcase name="signUp_withEmailConfirmation_returnsNeedsConfirmation" classname="com.syncstream.app.AuthApiTest" time="0.004"/>
+  <testcase name="signIn_mapsGoTrueErrorBody" classname="com.syncstream.app.AuthApiTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>

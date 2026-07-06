@@ -1,0 +1,23 @@
+# Xcode projesi üretimi (Mac üzerinde): `brew install xcodegen && xcodegen generate`
+# Ardından: her build öncesi KMP framework'ünü üretmek için build phase script'i
+# `./gradlew :composeApp:embedAndSignAppleFrameworkForXcode` kullanılır.
+name: iosApp
+options:
+  bundleIdPrefix: com.syncstream
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  iosApp:
+    type: application
+    platform: iOS
+    sources: [iosApp]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.syncstream.app
+        FRAMEWORK_SEARCH_PATHS: "$(SRCROOT)/../composeApp/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)"
+        OTHER_LDFLAGS: "$(inherited) -framework ComposeApp"
+    preBuildScripts:
+      - name: Build Compose Framework
+        script: |
+          cd "$SRCROOT/.."
+          ./gradlew :composeApp:embedAndSignAppleFrameworkForXcode

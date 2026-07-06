@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.syncstream.app.AdDetectorTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-07-05T19:24:37" hostname="ROOT-LEGION" time="0.046">
+  <properties/>
+  <testcase name="userPauseIsNotAnAd" classname="com.syncstream.app.AdDetectorTest" time="0.017"/>
+  <testcase name="stalledTimeWhilePlayingIsDetectedAsAd" classname="com.syncstream.app.AdDetectorTest" time="0.026"/>
+  <testcase name="backwardSeekIsTreatedAsAdvance" classname="com.syncstream.app.AdDetectorTest" time="0.0"/>
+  <testcase name="bufferingCountsTowardStall" classname="com.syncstream.app.AdDetectorTest" time="0.0"/>
+  <testcase name="timeAdvancingAgainEndsAd" classname="com.syncstream.app.AdDetectorTest" time="0.0"/>
+  <testcase name="normalPlaybackProducesNoSignal" classname="com.syncstream.app.AdDetectorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

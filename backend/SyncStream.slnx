@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SyncStream.Api.Tests/SyncStream.Api.Tests.csproj" />
+  <Project Path="SyncStream.Api/SyncStream.Api.csproj" />
+</Solution>
